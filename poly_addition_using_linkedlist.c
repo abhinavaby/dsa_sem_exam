@@ -8,7 +8,7 @@ struct node {
 };
 
 struct node *create() {
-    struct node *head = NULL, *temp, *newnode;
+    struct node *head    = NULL, *temp, *newnode;
     int n, i;
 
     printf("Enter number of terms: ");
